@@ -6,3 +6,4 @@ Today I practiced:
 - `git add`
 - `git commit`
 - `git push`
+- `git switch -c` (branching)
